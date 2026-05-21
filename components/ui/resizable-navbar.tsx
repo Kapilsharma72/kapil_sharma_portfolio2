@@ -105,7 +105,7 @@ export const NavbarLogo = ({ className }: { className?: string }) => {
                 />
             </div>
             <span className="text-sm font-semibold text-white tracking-wide">
-                Tushar
+                Kapil Sharma
             </span>
         </Link>
     );

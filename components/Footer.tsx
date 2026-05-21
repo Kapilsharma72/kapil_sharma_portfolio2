@@ -1,7 +1,9 @@
-import { FaLocationArrow, FaCalendarAlt } from "react-icons/fa";
+import { FaLocationArrow, FaEnvelope } from "react-icons/fa";
 import Link from "next/link";
 import MagicButton from "./ui/MagicButton";
 import { LayoutTextFlip } from "./ui/layout-text-flip";
+import { socialMedia } from "@/data";
+import Image from "next/image";
 
 const Footer = () => {
   return (
@@ -21,29 +23,37 @@ const Footer = () => {
           <span>to the next level?</span>
         </h1>
         <p className="text-white-200 mt-6 md:mt-10 mb-8 max-w-xl text-center relative z-10">
-          Reach out to me today and let&apos;s discuss how I can help you
-          achieve your goals.
+          I&apos;m actively looking for Full Stack / MERN Stack roles. Reach out and let&apos;s build something great together.
         </p>
-        <a href="https://topmate.io/tusharbhardwaj" target="_blank" rel="noopener noreferrer" className="relative z-10">
+        <a href="mailto:sharmakapil49996@gmail.com" className="relative z-10">
           <MagicButton
-            title="Book a Call / Message"
-            icon={<FaCalendarAlt />}
+            title="Get In Touch"
+            icon={<FaEnvelope />}
             position="right"
           />
         </a>
       </div>
       <div className="flex mt-16 md:flex-row flex-col justify-between items-center gap-y-6 px-4 md:px-12">
         <p className="md:text-base text-sm md:font-normal font-light text-center">
-          Copyright © 2026 <a href="https://buymeacoffee.com/tusharbhardwaj" target="_blank" rel="noopener noreferrer" className="text-purple font-semibold hover:text-purple/80 transition-colors">Tushar Bhardwaj</a>
+          Copyright © 2025{" "}
+          <span className="text-purple font-semibold">Kapil Sharma</span>
         </p>
 
         <div className="flex items-center justify-center gap-4">
           <p className="md:text-base text-sm md:font-normal font-light">Find me on</p>
-          <Link href="https://minianonlink.vercel.app/tusharbhardwaj" target="_blank" rel="noopener noreferrer">
-            <button className="px-6 py-2 rounded-full border border-white/20 bg-black-200/50 text-purple font-semibold hover:text-purple/80 hover:bg-white/10 hover:border-white/40 transition-all flex items-center justify-center gap-2 backdrop-blur-sm shadow-md">
-              MiniLink
-            </button>
-          </Link>
+          <div className="flex items-center gap-3">
+            {socialMedia.map((profile) => (
+              <Link
+                key={profile.id}
+                href={profile.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 flex items-center justify-center rounded-full border border-white/20 bg-black-200/50 hover:bg-white/10 hover:border-white/40 transition-all backdrop-blur-sm shadow-md"
+              >
+                <Image src={profile.img} alt="social" width={20} height={20} className="object-contain" />
+              </Link>
+            ))}
+          </div>
         </div>
       </div>
     </footer>

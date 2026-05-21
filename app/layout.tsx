@@ -5,8 +5,8 @@ import { ThemeProvider } from "./provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Tushar Bhardwaj",
-  description: "Modern Portfolio",
+  title: "Kapil Sharma | Full Stack Developer",
+  description: "Portfolio of Kapil Sharma — MERN Stack Developer with 10+ production-deployed web applications.",
 };
 
 export default function RootLayout({

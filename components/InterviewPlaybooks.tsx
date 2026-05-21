@@ -11,10 +11,10 @@ const InterviewPlaybooks = () => {
             </div>
 
             <h1 className="heading text-center text-4xl font-semibold text-gray-900 dark:text-white mb-4">
-                Interview <span className="text-purple">Playbooks</span>
+                Project <span className="text-purple">Deep Dives</span>
             </h1>
             <p className="text-center text-white-200/50 text-sm md:text-base mb-16 max-w-lg mx-auto">
-                Curated guides and strategies to ace technical interviews
+                Behind-the-scenes breakdowns of how I built my key projects
             </p>
             <div className="h-full w-full px-4 md:px-10 flex justify-center relative z-10">
                 <BookFlip items={interviewPlaybooks} />

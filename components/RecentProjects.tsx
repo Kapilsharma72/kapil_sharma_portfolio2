@@ -1,5 +1,5 @@
 "use client";
-import { FaLocationArrow } from "react-icons/fa6";
+import { FaLocationArrow, FaGithub } from "react-icons/fa6";
 import { projects } from "@/data";
 import { CardBody, CardContainer, CardItem } from "./ui/3d-card";
 import { Button } from "./ui/moving-border";
@@ -46,15 +46,28 @@ const RecentProjects = () => {
                   />
                 </CardItem>
                 <div className="flex justify-between items-center mt-6 md:mt-8">
-                  <CardItem
-                    translateZ={20}
-                    as="a"
-                    href={item.link}
-                    target="__blank"
-                    className="px-4 py-2 rounded-xl text-xs font-normal dark:text-white"
-                  >
-                    Check Live Site →
-                  </CardItem>
+                  <div className="flex items-center gap-3">
+                    <CardItem
+                      translateZ={20}
+                      as="a"
+                      href={item.link}
+                      target="_blank"
+                      className="px-3 py-2 rounded-xl text-xs font-normal dark:text-white flex items-center gap-1"
+                    >
+                      Live Site <FaLocationArrow className="w-3 h-3" />
+                    </CardItem>
+                    {"github" in item && item.github && (
+                      <CardItem
+                        translateZ={20}
+                        as="a"
+                        href={item.github as string}
+                        target="_blank"
+                        className="px-3 py-2 rounded-xl text-xs font-normal dark:text-white/70 flex items-center gap-1 hover:text-white transition-colors"
+                      >
+                        GitHub <FaGithub className="w-3 h-3" />
+                      </CardItem>
+                    )}
+                  </div>
                   <CardItem
                     translateZ={20}
                     as="div"
@@ -79,7 +92,7 @@ const RecentProjects = () => {
         ))}
       </div>
       <div className="mt-16 flex justify-center w-full">
-        <Link href="https://github.com/TuShArBhArDwA" target="_blank">
+        <Link href="https://github.com/Kapilsharma72" target="_blank">
           <Button
             borderRadius="1.75rem"
             className="bg-white dark:bg-black text-black dark:text-white border-neutral-200 dark:border-slate-800"

@@ -22,8 +22,8 @@ const NavbarWrapper = () => {
             <NavBody>
                 <NavbarLogo />
                 <NavItems items={navItems} />
-                <NavbarButton variant="primary" href="https://topmate.io/tusharbhardwaj">
-                    Book a Call
+                <NavbarButton variant="primary" href="mailto:sharmakapil49996@gmail.com">
+                    Hire Me
                 </NavbarButton>
             </NavBody>
 
@@ -55,10 +55,10 @@ const NavbarWrapper = () => {
                         <NavbarButton
                             onClick={() => setIsMobileMenuOpen(false)}
                             variant="primary"
-                            href="https://topmate.io/tusharbhardwaj"
+                            href="mailto:sharmakapil49996@gmail.com"
                             className="w-full text-center"
                         >
-                            Book a Call
+                            Hire Me
                         </NavbarButton>
                     </div>
                 </MobileNavMenu>

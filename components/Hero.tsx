@@ -5,7 +5,7 @@ import { Spotlight } from "./ui/Spotlight"
 import { motion, AnimatePresence } from "framer-motion"
 import { useEffect, useState } from "react"
 
-const roles = ["Software Developer", "Full-Stack Engineer", "Open Source Contributor", "Industry Evangelist"];
+const roles = ["Full Stack Developer", "MERN Stack Engineer", "Open Source Contributor", "AI Integration Enthusiast"];
 
 const Hero = () => {
     const [roleIndex, setRoleIndex] = useState(0);
@@ -65,7 +65,7 @@ const Hero = () => {
                     >
                         Hi, I&apos;m{" "}
                         <span className="bg-gradient-to-r from-purple via-indigo-300 to-purple bg-clip-text text-transparent">
-                            Tushar
+                            Kapil Sharma
                         </span>
                     </motion.h1>
 
@@ -93,7 +93,7 @@ const Hero = () => {
                         <a href="#projects" className="w-full sm:w-auto flex justify-center">
                             <MagicButton title="View Projects" icon={<FaArrowDown />} position="right" />
                         </a>
-                        <a href="https://drive.google.com/file/d/1LNtZwuccrrcKpyhu_-gnnZ4wOujIIpX2/view" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto flex justify-center">
+                        <a href="https://drive.google.com/file/d/119Z-bTm-9q0ntzTuTruabjxj79smBy0v/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto flex justify-center">
                             <button className="relative inline-flex h-12 w-full overflow-hidden rounded-lg border border-white/20 bg-white/5 px-7 text-sm font-medium text-white hover:bg-white/10 transition-colors focus:outline-none md:w-60 items-center justify-center gap-2 backdrop-blur-sm">
                                 View Resume <FaExternalLinkAlt />
                             </button>

@@ -278,7 +278,7 @@ const MemeCat = () => {
                     </motion.div>
                     {/* Name Tag */}
                     <span className="mt-1 text-[8px] md:text-[10px] font-bold text-purple bg-black-200/80 px-2 py-0.5 rounded-full border border-purple/30 whitespace-nowrap tracking-wider">
-                        MINI ANON
+                        KAPIL&apos;S CAT
                     </span>
                 </div>
             </motion.div>
@@ -320,7 +320,7 @@ const MemeCat = () => {
                                     I am <span className="text-purple">Mini Anon</span>!
                                 </h2>
                                 <p className="text-white-200 text-sm text-center">
-                                    Ask me anything about Tushar!
+                                    Ask me anything about Kapil!
                                 </p>
                             </div>
 
@@ -337,12 +337,10 @@ const MemeCat = () => {
 
                             <div className="mt-6 pt-4 border-t border-white/10 flex justify-center">
                                 <a
-                                    href="https://www.buymeacoffee.com/tusharbhardwaj"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="flex items-center gap-2 px-4 py-2 bg-[#FFDD00] text-black font-bold rounded-full hover:bg-[#ffea00] transition-transform hover:scale-105"
+                                    href="mailto:sharmakapil49996@gmail.com"
+                                    className="flex items-center gap-2 px-4 py-2 bg-purple text-white font-bold rounded-full hover:bg-purple/80 transition-transform hover:scale-105"
                                 >
-                                    ☕ Buy me pet food
+                                    ✉️ Contact Kapil
                                 </a>
                             </div>
                         </motion.div>

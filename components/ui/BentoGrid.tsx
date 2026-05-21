@@ -2,7 +2,7 @@
 import { cn } from "@/utils/cn";
 import { BackgroundGradientAnimation } from "./GradientBg";
 import { GlobeDemo } from "./GridGlobe"
-import Lottie from "react-lottie";
+import dynamic from "next/dynamic";
 import { useState } from "react";
 import Image from "next/image";
 import animationData from '@/data/confetti.json';
@@ -10,9 +10,10 @@ import MagicButton from "./MagicButton";
 import { IoCopyOutline } from "react-icons/io5";
 import {
   TextRevealCard,
-  TextRevealCardDescription,
-  TextRevealCardTitle,
 } from "./text-reveal-card";
+
+// Dynamically import Lottie to avoid SSR document access crash
+const Lottie = dynamic(() => import("react-lottie"), { ssr: false });
 export const BentoGrid = ({
   className,
   children,
@@ -68,7 +69,7 @@ export const BentoGridItem = ({
   };
 
   const handleCopy = () => {
-    const text = "tusharbhardwaj2617@gmail.com";
+    const text = "sharmakapil49996@gmail.com";
     navigator.clipboard.writeText(text);
     setCopied(true);
   };
@@ -139,7 +140,7 @@ export const BentoGridItem = ({
           {id === 5 && (
             <div className="relative w-full h-full flex items-center justify-center">
               <TextRevealCard
-                text={<>Currently building <span className="blur-[2px]">a SaaS Product</span></>}
+                text={<>Currently building <span className="blur-[2px]">full-stack apps with OpenAI & Docker</span></>}
                 revealText={title as string}
                 className="w-full h-full bg-transparent border-none"
               >
